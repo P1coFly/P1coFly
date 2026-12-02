@@ -1,4 +1,4 @@
-## Hi, I'm Artem 👋
+## Hi, I'm Artyom 👋
 
 Backend developer working with **Go**. I build services, APIs and bots.
 
