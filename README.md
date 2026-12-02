@@ -1,8 +1,8 @@
 ## Hi, I'm Artem 👋
 
-Backend developer working with **Go Developer, Clustering & Authorization team: HA clustering on Linux with Pacemaker**. I build services, APIs and bots.
+Backend developer working with **Go**. I build services, APIs and bots.
 
-- 💼 Go Developer, Clustering & Authorization team
+- 💼 Go Developer, Clustering & Authorization team: HA clustering on Linux with Pacemaker
 - 🤖 Side projects: Telegram/MAX bots and Mini Apps, third-party API integrations
 - 📚 Learning: distributed systems, observability, Kubernetes
 - 📍 Moscow
